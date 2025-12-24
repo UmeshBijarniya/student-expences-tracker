@@ -1,0 +1,2 @@
+id|date|direction|friend_name|amount|purpose|status
+1|2025-11-20|borrowed|raushan|800.0|trip|unpaid

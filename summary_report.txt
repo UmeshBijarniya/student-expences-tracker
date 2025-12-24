@@ -1,0 +1,29 @@
+======================================================================
+PERSONAL FINANCE MANAGEMENT SYSTEM - SUMMARY REPORT
+Generated on: 2025-11-20 23:15:03
+======================================================================
+
+OVERALL FINANCIAL SUMMARY
+----------------------------------------------------------------------
+Total Income:     ₹1,500.00
+Total Expenses:   ₹0.00
+Current Savings:  ₹1,500.00
+
+FRIENDS LOAN SUMMARY
+----------------------------------------------------------------------
+
+You Owe:
+  raushan: ₹800.00
+
+Friends Owe You:
+  None
+
+RECENT TRANSACTIONS (Last 10)
+----------------------------------------------------------------------
+ id       date   type     category  amount  description
+  1 2025-11-20 income       salary   500.0 pocket money
+  2 2025-11-20 income pocket money  1000.0   for sharab
+
+======================================================================
+END OF REPORT
+======================================================================

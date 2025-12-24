@@ -1,0 +1,3 @@
+id|date|type|category|amount|description
+1|2025-11-20|income|salary|500.0|pocket money
+2|2025-11-20|income|pocket money|1000.0|for sharab
